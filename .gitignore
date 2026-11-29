@@ -1,0 +1,9 @@
+# Temporary and backup files
+*.tmp
+*.bak
+
+# OS junk
+.DS_Store
+
+# Personal scratch drafts
+drafts/
