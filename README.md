@@ -1,3 +1,3 @@
 # My GitHub Knowledge Base
 
-A personal sandbox for practicing Git, GitHub, and Markdown workflows.
+My living knowledge base powered by Git and GitHub.
